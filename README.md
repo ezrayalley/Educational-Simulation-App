@@ -13,7 +13,6 @@ An interactive 3D science learning app built in **Unity**, where students experi
 ![C#](https://img.shields.io/badge/C%23-Scripting-512BD4?logo=csharp&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Google-Gemini%20API-4285F4?logo=google&logoColor=white)
 ![Platforms](https://img.shields.io/badge/Platforms-WebGL%20%7C%20Android%20%7C%20Desktop-success)
-![Level](https://img.shields.io/badge/Level-High%20School%20Science-orange)
 
 <img src="docs/images/banner.png" alt="Educational Simulation App main menu" width="800"/>
 
