@@ -133,7 +133,7 @@ git clone https://github.com/<your-username>/<your-repo>.git
 
 - 📚 **RAG** so AI answers are grounded in the syllabus
 - 🧩 Additional interactive learning activities
-- 🥽 Extend to **AR / VR**
+- 🥽 Extend to **VR**
 
 ---
 
