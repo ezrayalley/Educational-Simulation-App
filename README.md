@@ -6,6 +6,9 @@
 
 An interactive 3D science learning app built in **Unity**, where students experiment with **Day and Night**, **Eclipses** and **Gravity**, then get instant help from a **Gemini-powered AI Tutor**.
 
+
+[![Live Demo](https://img.shields.io/badge/▶_Live_Demo-Play_in_browser-brightgreen?style=for-the-badge)](https://ezrayalley.github.io/Educational-Simulation-App/)
+
 ![Unity](https://img.shields.io/badge/Unity-3D-black?logo=unity)
 ![C#](https://img.shields.io/badge/C%23-Scripting-512BD4?logo=csharp&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Google-Gemini%20API-4285F4?logo=google&logoColor=white)
